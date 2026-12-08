@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ізденіс 209 — «Дарын», «Зерде» ғылыми жобалары және педагог аттестациясы | №209 мектеп-гимназия</title>
-<meta name="claude:search" content="Мектептегі ғылыми-әдістемелік жұмыс жөніндегі директор орынбасарына арналған телефонға орнатылатын қазақша қосымша. Онда «Дарын» және «Зерде» ғылыми жобалар конкурстары туралы мәлімет пен өтінім формасы, педагогтерді аттестаттау анықтамалығы мен калькуляторы, жас мамандарға тәлімгерлік пен психологиялық қолдау бөлімі және завуч панелі бар. Төменгі мәзірлі мобильді қосымша (PWA) түрінде жасалған.">
+<meta name="claude:search" content="Мектептегі ғылыми-әдістемелік жұмыс жөніндегі директор орынбасарына арналған телефонға орнатылатын қазақша қосымша. Онда «Дарын» және «Зерде» ғылыми жобалар конкурстары туралы мәлімет пен өтінім формасы, педагогтерді аттестаттау анықтамалығы мен калькуляторы, жас мамандарға тәлімгерлік пен психологиялық қолдау бөлімі және директордың әдістемелік ісі жөніндегі орынбасарына арналған басқару бөлімі бар. Төменгі мәзірлі мобильді қосымша (PWA) түрінде жасалған.">
 <meta name="description" content="№209 мектеп-гимназияның (Алматы, Алатау ауданы) ғылыми-әдістемелік қосымшасы: «Дарын» және «Зерде» ғылыми жобалар конкурсына онлайн өтінім, педагогтерді аттестаттау 2026 (№83 бұйрық, №514 тізбе, ПББ шекті балдары), жас мамандарға тәлімгерлік пен психологиялық қолдау. Телефонға орнатылады.">
-<meta name="keywords" content="Ізденіс 209, 209 мектеп-гимназия, Дарын ғылыми жобалар, Зерде конкурсы, педагог аттестациясы, аттестация 2026, №83 бұйрық, №514 бұйрық, ПББ, педагог-модератор, педагог-сарапшы, тәлімгерлік, жас маман, ғылыми завуч">
+<meta name="keywords" content="Ізденіс 209, 209 мектеп-гимназия, Дарын ғылыми жобалар, Зерде конкурсы, педагог аттестациясы, аттестация 2026, №83 бұйрық, №514 бұйрық, ПББ, педагог-модератор, педагог-сарапшы, тәлімгерлік, жас маман, директордың әдістемелік ісі жөніндегі орынбасары">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://dauletbayevaarshat-cyber.github.io/izdenis209/">
 <meta property="og:type" content="website">
@@ -91,19 +91,18 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--card);m
 :root[data-theme=dark] .bnav a[aria-current=page]{color:var(--gold)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bnav a[aria-current=page]{color:var(--gold)}}
 @media(max-width:860px){.tabs{display:none}.bnav{display:block}}
 @media(min-width:861px){body{padding-bottom:0}}
-#installBtn{display:none}
 </style>
 <header class="top"><div class="wrap">
   <a class="brand" href="#home"><svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0f93b3"/><circle cx="32" cy="32" r="17" fill="none" stroke="#f2b705" stroke-width="5"/><path d="M19 21l26 22M45 21L19 43M32 15v34M15 32h34" stroke="#f2b705" stroke-width="3.5" stroke-linecap="round"/></svg>
   <span><b>Ізденіс 209</b><small>Ғылыми-әдістемелік қосымша</small></span></a>
   <nav class="tabs" aria-label="Бөлімдер">
-    <a href="#home">Басты</a><a href="#jobalar">Ғылыми жобалар</a><a href="#attest">Аттестация</a><a href="#jas">Жас маман</a><a href="#zavuch">Завуч</a>
+    <a href="#home">Басты</a><a href="#jobalar">Ғылыми жобалар</a><a href="#attest">Аттестация</a><a href="#jas">Жас маман</a><a href="#admin" aria-label="Басқару бөліміне кіру"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="vertical-align:-2px;margin-right:4px"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Кіру</a>
   </nav>
-  <button class="btn gold sm" id="installBtn" type="button">Орнату</button>
 </div></header>
 
 <noscript><p class="wrap" style="padding:16px 0">Бұл қосымша толық жұмыс істеуі үшін браузерде JavaScript қосулы болуы керек.</p></noscript>
 <main class="wrap">
+<div class="note small" id="noServer" hidden style="margin-top:14px"><b>Сервер әлі қосылмаған.</b> Өтінімдер жіберілуі үшін <code>config.js</code> файлына Google Apps Script сілтемесін қойыңыз (нұсқаулық — <code>server/Code.gs</code>).</div>
 
 <!-- ============ БАСТЫ ============ -->
 <style>
@@ -118,7 +117,8 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--card);m
 .dl{list-style:none;padding:0;margin:0}.dl li{display:grid;grid-template-columns:5.2em 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .dl .d{font:800 15px Montserrat,system-ui,sans-serif;color:var(--deep);white-space:nowrap}
 :root[data-theme=dark] .dl .d{color:var(--gold)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dl .d{color:var(--gold)}}
-.dl .past{opacity:.5}.dl.mine li{grid-template-columns:auto 1fr}
+.dl .past{opacity:.5}
+.inst{margin-top:14px}.inst-top{display:flex;gap:14px;align-items:flex-start}.inst-ic{flex:none}.inst-hint{background:var(--soft);border-radius:12px;padding:12px 14px;margin:12px 0 0}.dl.mine li{grid-template-columns:auto 1fr}
 </style>
 <section class="view" id="v-home">
   <div class="hero">
@@ -150,17 +150,16 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--card);m
   </div>
 
   <div class="grid" style="margin-top:14px">
-    <div class="card"><h2>Жақын мерзімдер</h2><ul class="dl" id="homeDeadlines"></ul><p class="small mut" style="margin-top:8px">Мерзімдерді завуч өз панелінен өзгертеді.</p></div>
+    <div class="card"><h2>Жақын мерзімдер</h2><ul class="dl" id="homeDeadlines"></ul><p class="small mut" style="margin-top:8px">Мерзімдерді директордың әдістемелік ісі жөніндегі орынбасары басқару бөлімінен өзгертеді.</p></div>
     <div class="card"><h2>Менің өтінімдерім</h2><div id="homeMine"></div>
-      <div class="note small"><b>Демо нұсқа.</b> Өтінімдер мен бағалаулар тек осы құрылғының жадында сақталады. Кейін ортақ базаға (мысалы, Google Sheets) қосуға болады.</div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ghost sm" type="button" id="mineRefresh">Мәртебесін жаңарту</button></div>
+      <p class="small mut" style="margin-top:8px">Өтінім нөмірі мен коды осы телефонда сақталады. Басқа құрылғыдан тексеру үшін оларды жазып алыңыз.</p></div>
   </div>
-<div class="card" id="installCard" style="margin-top:14px">
-    <h2>Телефонға орнату</h2>
-    <div class="row2">
-      <div><h3>Android (Chrome)</h3><p class="small">Сайтты ашып, жоғарыдағы <b>«Орнату»</b> батырмасын басыңыз. Батырма көрінбесе, Chrome мәзірінен (⋮) <b>«Басты экранға қосу» / «Установить приложение»</b> пунктін таңдаңыз.</p></div>
-      <div><h3>iPhone (Safari)</h3><p class="small">Сайтты Safari-де ашыңыз → төмендегі <b>«Бөлісу»</b> (□↑) батырмасы → <b>«На экран Домой»</b> → «Добавить».</p></div>
-    </div>
-    <p class="small mut" id="installState">Орнатылған соң қосымша жеке белгішемен ашылады және интернетсіз де жұмыс істейді.</p>
+<div class="card inst" id="installCard">
+    <div class="inst-top"><span class="inst-ic"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b4a63"/><circle cx="32" cy="32" r="15" fill="none" stroke="#f2b705" stroke-width="5"/><path d="M21 23l22 18M43 23L21 41M32 15v34M15 32h34" stroke="#f2b705" stroke-width="3.5" stroke-linecap="round"/></svg></span>
+    <div><h3 style="margin:0 0 4px">Ізденіс 209 қосымшасын орнат</h3><p class="small mut" style="margin:0">Мектеп барлық мұғалім мен оқушыға орнатуды ұсынады: ғылыми жобаға өтінім, аттестация, жас маманға қолдау — бәрі бір жерде.</p></div></div>
+    <button class="btn" type="button" id="installGo" style="width:100%;margin-top:14px">Орнату</button>
+    <p class="inst-hint small" id="installHint" hidden></p>
   </div>
 </section>
 
@@ -186,7 +185,7 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--card);m
     <div class="card">
       <h2>Кезеңдер</h2>
       <ol class="steps">
-        <li><b>Мектепішілік кезең</b><br><span class="mut small">Жобаларды ғылыми завуч пен әдістемелік бірлестіктер қарайды, үздіктері жолдама алады.</span></li>
+        <li><b>Мектепішілік кезең</b><br><span class="mut small">Жобаларды директордың әдістемелік ісі жөніндегі орынбасары мен әдістемелік бірлестіктер қарайды, үздіктері жолдама алады.</span></li>
         <li><b>Аудандық кезең</b><br><span class="mut small">Алатау ауданы білім бөлімі ұйымдастырады.</span></li>
         <li><b>Қалалық кезең</b><br><span class="mut small">«Алматы дарыны» — республикалық кезеңге іріктеу.</span></li>
         <li><b>Республикалық (қорытынды) кезең</b><br><span class="mut small" id="repStage"></span></li>
@@ -207,6 +206,7 @@ details{border:1px solid var(--line);border-radius:12px;background:var(--card);m
         <div><label for="a_contest">Конкурс</label><select id="a_contest" required><option value="zerde">«Зерде» (2–7 сынып)</option><option value="daryn">«Дарын» ғылыми жобалар (8–11 сынып)</option></select></div>
         <div><label for="a_grade">Сынып</label><select id="a_grade" required></select></div>
       </div>
+      <input id="a_hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
       <label for="a_name">Оқушының аты-жөні</label><input id="a_name" required autocomplete="off" placeholder="Мысалы: Серікқызы Аружан">
       <label for="a_coauthor">Тең автор (топтық жоба болса)</label><input id="a_coauthor" autocomplete="off" placeholder="Міндетті емес">
       <div class="row2">
@@ -312,13 +312,13 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
     <h2>Сұрақ-жауап</h2>
     <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="faqQ" type="search" placeholder="Мысалы: декрет, ПББ, мерзімінен бұрын, эссе…" aria-label="Сұрақтарды іздеу"></div>
     <div id="faqList" style="margin-top:8px"></div>
-    <p class="mut small" id="faqEmpty" hidden>Сәйкес сұрақ табылмады. Сұрағыңызды төменде завучқа қалдырыңыз.</p>
+    <p class="mut small" id="faqEmpty" hidden>Сәйкес сұрақ табылмады. Сұрағыңызды төменде директордың әдістемелік ісі жөніндегі орынбасарына қалдырыңыз.</p>
   </div>
 
   <div class="grid" style="margin-top:14px">
     <div class="card"><h2>Мектептегі сұрақ-жауаптар</h2><div id="schoolQA"></div></div>
     <form class="card" id="qForm" novalidate>
-      <h2>Завучқа сұрақ қою</h2>
+      <h2>Директордың әдістемелік ісі жөніндегі орынбасарына сұрақ қою</h2>
       <label for="q_text">Сұрағыңыз</label><textarea id="q_text" required></textarea>
       <label for="q_name">Атыңыз (міндетті емес)</label><input id="q_name" autocomplete="off">
       <p class="small" id="q_err" style="color:var(--bad);min-height:1.2em" role="alert"></p>
@@ -358,12 +358,12 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
       </ol>
       <details><summary>Тәлімгер кім бола алады?</summary><div>Тәлімгер «педагог-зерттеуші» немесе «педагог-шебер» санатында болуы тиіс. Ол педагогикалық этиканы сақтайды, ал соңғы 3 жылдағы оқушыларының білім сапасы кемінде 60–70% (шағын жинақты мектепте 50–60%) болуы керек. Бір педагогке бір тәлімгер бекітіледі.</div></details>
       <details><summary>Жас маманның міндеттері</summary><div>Кәсіби деңгейін арттыру, тәлімгердің ұсынымдарын ескеру, басқа мұғалімдердің сабақтарына қатысу, әдістемелік бірлестік пен педагогикалық кеңесте өз жұмысын ұсыну, тәлімгерлік жоспарындағы іс-шараларды орындау.</div></details>
-      <details><summary>Қандай құжаттар болуы керек?</summary><div>Тәлімгерлік жоспары (завуч келіседі, директор бекітеді), диагностика нәтижелері, бірінші жарты жылдықтағы аралық есеп пен бейнеролик, тәлімгердің қорытынды есебі.</div></details>
+      <details><summary>Қандай құжаттар болуы керек?</summary><div>Тәлімгерлік жоспары (директордың әдістемелік ісі жөніндегі орынбасары келіседі, директор бекітеді), диагностика нәтижелері, бірінші жарты жылдықтағы аралық есеп пен бейнеролик, тәлімгердің қорытынды есебі.</div></details>
     </div>
 
     <form class="card" id="mForm" novalidate>
       <h2>Тәлімгерді бағалау</h2>
-      <p class="small mut">Сауалнаманы жас маман толтырады. Жауаптар тәлімгерлердің жұмысын жақсарту үшін тек завучқа жиынтық түрде көрінеді.</p>
+      <p class="small mut">Сауалнаманы жас маман толтырады. Жауаптар тәлімгерлердің жұмысын жақсарту үшін тек директордың әдістемелік ісі жөніндегі орынбасарына жиынтық түрде көрінеді.</p>
       <div class="row2">
         <div><label for="m_mentor">Тәлімгердің аты-жөні</label><input id="m_mentor" required autocomplete="off" list="mentorNames"></div>
         <div><label for="m_month">Кезең</label><select id="m_month"></select></div>
@@ -389,7 +389,7 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
       </div>
       <form id="pForm" novalidate>
         <h3>Мектеп психологына жазу</h3>
-        <p class="small mut">Сұрағыңыз завуч арқылы мектеп психологына жеткізіледі. Атыңызды жазбауға болады.</p>
+        <p class="small mut">Сұрағыңыз директордың әдістемелік ісі жөніндегі орынбасары арқылы мектеп психологына жеткізіледі. Атыңызды жазбауға болады.</p>
         <label for="p_topic">Тақырып</label>
         <select id="p_topic"><option>Шаршау, күйзеліс</option><option>Сыныппен, тәртіппен жұмыс</option><option>Ата-аналармен қарым-қатынас</option><option>Әріптестермен қарым-қатынас</option><option>Басқа</option></select>
         <label for="p_text">Жағдайды қысқаша жазыңыз</label><textarea id="p_text" required></textarea>
@@ -410,7 +410,7 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
   </div>
 </section>
 
-<!-- ============ ЗАВУЧ ============ -->
+<!-- ============ БАСҚАРУ БӨЛІМІ ============ -->
 <style>
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
@@ -425,47 +425,44 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
 .zp{display:none}.zp.on{display:block}
 .qa{border-bottom:1px solid var(--line);padding:12px 0}.qa:last-child{border:0}
 .empty{color:var(--mut);padding:18px 0;text-align:center}
-.lock{max-width:420px;margin:30px auto;text-align:center}
+.lock{max-width:440px;margin:30px auto;text-align:center}
 .mini{display:flex;flex-wrap:wrap;gap:6px}
 .mini label{margin:0;font-weight:400;font-size:13px;display:flex;align-items:center;gap:4px;background:var(--soft);padding:4px 8px;border-radius:8px}
 .mini input{width:18px;height:18px}
 select.st{min-width:9em;padding:6px 8px;font-size:14px}
 </style>
-<section class="view" id="v-zavuch">
+<section class="view" id="v-admin">
   <div id="lock" class="card lock">
-    <h2>Завуч панелі</h2>
-    <p class="mut small">Демо нұсқада кіру коды: <b>2090</b>. Бұл нақты қорғау емес. Нақты нұсқада кіру сервер арқылы жасалады.</p>
-    <form id="pinForm"><label for="pin">Кіру коды</label><input id="pin" type="password" inputmode="numeric" autocomplete="off"><p class="small" id="pinErr" style="color:var(--bad);min-height:1.2em"></p><button class="btn" type="submit">Кіру</button></form>
+    <h2>Басқару бөліміне кіру</h2>
+    <p class="mut small">Бұл бөлім директордың әдістемелік ісі жөніндегі орынбасарына арналған.</p>
+    <form id="pinForm"><label for="pin">Құпия сөз</label><input id="pin" type="password" autocomplete="current-password"><p class="small" id="pinErr" style="color:var(--bad);min-height:1.2em" role="alert"></p><button class="btn" type="submit">Кіру</button></form>
   </div>
   <div id="panel" hidden>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h1 style="margin:0">Завуч панелі</h1><button class="btn ghost sm" id="logout" type="button">Шығу</button></div>
-    <p class="mut small">Ғылыми-әдістемелік жұмыс жөніндегі директор орынбасарына арналған бөлім.</p>
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap"><div><h1 style="margin:0 0 4px">Директордың әдістемелік ісі жөніндегі орынбасары</h1><p class="mut small" style="margin:0">Басқару бөлімі · деректер мектептің Google кестесінде сақталады</p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost sm" id="sheetLink" target="_blank" rel="noopener" hidden>Google кесте</a><button class="btn ghost sm" id="reload" type="button">Жаңарту</button><button class="btn ghost sm" id="logout" type="button">Шығу</button></div></div>
+    <p class="small mut" id="admState" style="min-height:1.2em;margin:8px 0" aria-live="polite"></p>
     <div class="kpis" id="kpis"></div>
-    <div class="ztabs" role="group" aria-label="Панель бөлімдері">
-      <button type="button" data-z="apps" aria-pressed="true">Өтінімдер</button><button type="button" data-z="ment" aria-pressed="false">Тәлімгерлер</button><button type="button" data-z="qs" aria-pressed="false">Сұрақтар</button><button type="button" data-z="dl" aria-pressed="false">Мерзімдер</button><button type="button" data-z="data" aria-pressed="false">Деректер</button>
+    <div class="ztabs" role="group" aria-label="Басқару бөлімдері">
+      <button type="button" data-z="apps" aria-pressed="true">Өтінімдер</button><button type="button" data-z="ment" aria-pressed="false">Тәлімгерлер</button><button type="button" data-z="qs" aria-pressed="false">Сұрақтар</button><button type="button" data-z="dl" aria-pressed="false">Мерзімдер</button>
     </div>
-
     <div class="zp on card" id="z-apps">
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-bottom:10px">
-        <div style="flex:1 1 180px"><label for="fC" style="margin-top:0">Конкурс</label><select id="fC"><option value="">Барлығы</option><option value="zerde">«Зерде»</option><option value="daryn">«Дарын»</option></select></div>
+        <div style="flex:1 1 180px"><label for="fC" style="margin-top:0">Конкурс</label><select id="fC"><option value="">Барлығы</option><option value="«Зерде»">«Зерде»</option><option value="«Дарын»">«Дарын»</option></select></div>
         <button class="btn sm" type="button" id="csvApps">CSV жүктеу</button><button class="btn ghost sm" type="button" id="copyApps">Кестені көшіру</button>
       </div>
       <div class="scroll"><table class="stack"><thead><tr><th>№</th><th>Оқушы</th><th>Сынып</th><th>Секция</th><th>Тақырып</th><th>Жетекші</th><th>Мәртебе</th><th></th></tr></thead><tbody id="appRows"></tbody></table></div>
       <p class="empty" id="appEmpty">Әзірге өтінім жоқ.</p>
     </div>
-
     <div class="zp card" id="z-ment">
       <p class="small mut">Жас мамандардың бағалауы бойынша жиынтық нәтиже (1–5). Тәлімгерлік құжаттарының бар-жоғын осы жерде белгілеңіз.</p>
       <div class="scroll"><table class="stack"><thead><tr><th>Тәлімгер</th><th class="num">Бағалау саны</th><th>Орташа балл</th><th class="num">Сабаққа қатысу (айына)</th><th>Құжаттар</th></tr></thead><tbody id="mentRows"></tbody></table></div>
       <p class="empty" id="mentEmpty">Әзірге бағалау жоқ.</p>
       <h3 style="margin-top:16px">Соңғы пікірлер</h3><div id="mentComments"></div>
     </div>
-
     <div class="zp card" id="z-qs">
       <p class="small mut">Аттестация сұрағына жауап жазып «Жариялау» батырмасын бассаңыз, жауап мұғалімдерге «Мектептегі сұрақ-жауаптар» бөлімінде көрінеді. Психологқа келген хаттар тек осы жерде тұрады.</p>
       <div id="qRows"></div>
     </div>
-
     <div class="zp card" id="z-dl">
       <form id="dlForm" class="row2" novalidate>
         <div><label for="dl_t">Іс-шара</label><input id="dl_t" required></div>
@@ -473,15 +470,6 @@ select.st{min-width:9em;padding:6px 8px;font-size:14px}
         <div style="align-self:end"><button class="btn" type="submit" style="width:100%;margin-top:12px">Қосу</button></div>
       </form>
       <ul class="dl" id="dlRows" style="margin-top:14px"></ul>
-    </div>
-
-    <div class="zp card" id="z-data">
-      <h3>Демо деректер</h3>
-      <p class="small mut">Қосымшаның қалай көрінетінін тексеру үшін үлгі өтінімдер мен бағалауларды жүктей аласыз. Олардың бәрі ойдан жасалған.</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="seed">Үлгі деректерді жүктеу</button><button class="btn ghost" type="button" id="wipe">Барлық деректі өшіру</button></div>
-      <p class="small" id="wipeAsk" hidden>Өтінімдер, бағалаулар мен сұрақтар осы құрылғыдан өшеді. Сенімдісіз бе? <button class="btn sm" style="background:var(--bad)" type="button" id="wipeYes">Иә, өшіру</button> <button class="btn ghost sm" type="button" id="wipeNo">Жоқ</button></p>
-      <h3 style="margin-top:18px">Ортақ базаға қосу</h3>
-      <p class="small mut">Қазір деректер әр телефонда бөлек сақталады. Оқушылардың өтінімі завучқа автоматты түрде жетуі үшін келесі қадамда Google Sheets (Apps Script) немесе басқа серверге қосылады.</p>
     </div>
   </div>
 </section>
@@ -492,11 +480,12 @@ select.st{min-width:9em;padding:6px 8px;font-size:14px}
   <a href="#jobalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>Жобалар</a>
   <a href="#attest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12l3 3 5-6"/></svg>Аттестация</a>
   <a href="#jas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 1.5-5 3-5s4 1 4 5"/></svg>Жас маман</a>
-  <a href="#zavuch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Завуч</a>
+  <a href="#admin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Кіру</a>
 </div></nav>
 <datalist id="mentorNames"></datalist>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="config.js"></script>
 <script>
 {
 /* ---------- көмекші функциялар ---------- */
@@ -511,6 +500,10 @@ const stamp=()=>new Date().toLocaleString('kk-KZ',{day:'2-digit',month:'2-digit'
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 
+const API=String(window.IZ_API||'').trim();
+const api=async body=>{if(!API)throw new Error('сервер әлі қосылмаған');let r;try{r=await fetch(API,{method:'POST',body:JSON.stringify(body)})}catch(e){throw new Error('интернет байланысын тексеріңіз')}
+ let j;try{j=await r.json()}catch(e){throw new Error('сервер жауап бермеді')}if(!j.ok){const er=new Error(j.error||'қате');er.auth=!!j.auth;throw er}return j};
+const busy=(b,on,t)=>{if(!b)return;if(!b.dataset.t)b.dataset.t=b.textContent;b.disabled=on;b.textContent=on?(t||'Жіберілуде…'):b.dataset.t};
 /* ---------- конкурстар деректері ---------- */
 const C={
  zerde:{name:'«Зерде»',full:'Оқушылардың зерттеу жобалары мен шығармашылық жұмыстарының республикалық «Зерде» конкурсы',grades:[2,3,4,5,6,7],
@@ -545,19 +538,19 @@ $('#a_contest').addEventListener('change',()=>{curC=$('#a_contest').value;render
 $('#a_dir').addEventListener('change',fillSec);
 const absWc=()=>{const n=words($('#a_abs').value);const w=$('#a_wc');w.textContent=n+' сөз';w.classList.toggle('bad',n>0&&(n<50||n>120))};
 $('#a_abs').addEventListener('input',absWc);
-$('#appForm').addEventListener('submit',e=>{e.preventDefault();
+$('#appForm').addEventListener('submit',async e=>{e.preventDefault();
  const v=id=>$('#'+id).value.trim();const err=$('#a_err');
  if(!v('a_name')||!v('a_topic')||!v('a_lead')||!v('a_abs')){err.textContent='Барлық міндетті жолдарды толтырыңыз.';return}
  const n=words(v('a_abs'));if(n<50||n>120){err.textContent='Аннотация 50–120 сөз болуы керек (қазір '+n+').';return}
  if(!$('#a_ok').checked){err.textContent='Ата-ана келісімін белгілеңіз.';return}
- err.textContent='';
- const apps=S.get('apps',[]);const year=new Date().getFullYear();const no='Ө-'+year+'-'+String(apps.length+1).padStart(4,'0');
- const a={id:uid(),no,contest:v('a_contest'),grade:+v('a_grade'),name:v('a_name'),co:v('a_coauthor'),dir:v('a_dir'),sec:v('a_sec'),topic:v('a_topic'),lead:v('a_lead'),phone:v('a_phone'),stage:v('a_stage'),abs:v('a_abs'),status:'Қабылданды',at:stamp()};
- apps.push(a);S.set('apps',apps);const mine=S.get('mine',[]);mine.push(a.id);S.set('mine',mine);
- const r=$('#a_receipt');r.style.display='block';
- r.innerHTML=`<b>Өтінім қабылданды · ${esc(no)}</b><br><span class="small">${esc(a.name)} · ${a.grade}-сынып · ${esc(C[a.contest].name)}, «${esc(a.sec)}» секциясы</span><br><span class="small mut">Мәртебесін «Басты» беттегі «Менің өтінімдерім» бөлімінен көре аласыз.</span>`;
- ['a_name','a_coauthor','a_topic','a_abs'].forEach(i=>$('#'+i).value='');$('#a_ok').checked=false;absWc();
- toast('Өтінім жіберілді: '+no);renderAll()});
+ err.textContent='';const btn=$('#appForm button[type=submit]');busy(btn,true);
+ const a={contest:v('a_contest'),grade:+v('a_grade'),name:v('a_name'),co:v('a_coauthor'),dir:v('a_dir'),sec:v('a_sec'),topic:v('a_topic'),lead:v('a_lead'),phone:v('a_phone'),stage:v('a_stage'),abs:v('a_abs'),consent:true,hp:$('#a_hp').value};
+ try{const j=await api({a:'app',...a});
+  const mine=S.get('mine2',[]);mine.push({no:j.no,code:j.code,topic:a.topic,name:a.name,contest:a.contest,status:'Қабылданды'});S.set('mine2',mine);
+  const r=$('#a_receipt');r.style.display='block';
+  r.innerHTML=`<b>Өтінім қабылданды · ${esc(j.no)}</b><br><span class="small">${esc(a.name)} · ${a.grade}-сынып · ${esc(C[a.contest].name)}, «${esc(a.sec)}» секциясы</span><br><span class="small">Тексеру коды: <b>${esc(j.code)}</b> — нөмір мен кодты жазып алыңыз.</span><br><span class="small mut">Мәртебесін «Басты» беттегі «Менің өтінімдерім» бөлімінен көре аласыз.</span>`;
+  ['a_name','a_coauthor','a_topic','a_abs'].forEach(i=>$('#'+i).value='');$('#a_ok').checked=false;absWc();toast('Өтінім жіберілді: '+j.no);renderMine()}
+ catch(x){err.textContent='Жіберу мүмкін болмады: '+x.message+'.'}finally{busy(btn,false)}});
 
 /* ---------- жоба чек-листі ---------- */
 const PROJ=['Титул беті (тақырып, автор, жетекші, мектеп)','Аннотация (қазақ, орыс, ағылшын тілдерінде)','Мазмұны','Кіріспе: өзектілігі, мақсаты, міндеттері, болжамы (гипотеза)','Зерттеу нысаны мен пәні, әдістері','Негізгі бөлім: теориялық шолу және өз зерттеуің','Нәтижелер: кесте, диаграмма, фото','Қорытынды: мақсатқа жеттің бе, болжам расталды ма','Пайдаланылған әдебиеттер тізімі','Қосымшалар (сауалнама, өлшеу хаттамасы)','Қорғауға арналған слайдтар мен баяндама','Плагиатқа тексеру'];
@@ -626,10 +619,14 @@ const renderFaq=()=>{const q=$('#faqQ').value.trim().toLowerCase();const hl=t=>{
  $('#faqList').innerHTML=list.map(([a,b])=>`<details ${q?'open':''}><summary>${hl(a)}</summary><div>${hl(b)}</div></details>`).join('');$('#faqEmpty').hidden=list.length>0};
 $('#faqQ').addEventListener('input',renderFaq);
 
-$('#qForm').addEventListener('submit',e=>{e.preventDefault();const t=$('#q_text').value.trim();if(!t){$('#q_err').textContent='Сұрақты жазыңыз.';return}$('#q_err').textContent='';
- const qs=S.get('qs',[]);qs.push({id:uid(),type:'att',text:t,name:$('#q_name').value.trim(),at:stamp(),answer:'',pub:false});S.set('qs',qs);$('#q_text').value='';$('#q_name').value='';toast('Сұрағыңыз завучқа жіберілді');renderAll()});
-const renderSchoolQA=()=>{const qs=S.get('qs',[]).filter(q=>q.type==='att'&&q.pub&&q.answer);
- $('#schoolQA').innerHTML=qs.length?qs.slice().reverse().map(q=>`<div class="qa"><b>${esc(q.text)}</b><p class="small" style="margin:6px 0 0">${esc(q.answer)}</p></div>`).join(''):'<p class="empty">Завуч жариялаған жауаптар осында шығады.</p>'};
+$('#qForm').addEventListener('submit',async e=>{e.preventDefault();const t=$('#q_text').value.trim();if(!t){$('#q_err').textContent='Сұрақты жазыңыз.';return}$('#q_err').textContent='';
+ const btn=$('#qForm button[type=submit]');busy(btn,true);
+ try{await api({a:'q',type:'att',text:t,name:$('#q_name').value.trim()});$('#q_text').value='';$('#q_name').value='';toast('Сұрағыңыз жіберілді')}
+ catch(x){$('#q_err').textContent='Жіберу мүмкін болмады: '+x.message+'.'}finally{busy(btn,false)}});
+let PUB=S.get('pubCache',{dl:[],qa:[]});
+const loadPub=async()=>{if(API){try{const r=await fetch(API+'?a=public');const j=await r.json();if(j.ok){PUB=j;S.set('pubCache',{dl:j.dl,qa:j.qa})}}catch(e){}}renderDl();renderSchoolQA()};
+const renderSchoolQA=()=>{const qs=PUB.qa||[];
+ $('#schoolQA').innerHTML=qs.length?qs.slice().reverse().map(q=>`<div class="qa"><b>${esc(q.q)}</b><p class="small" style="margin:6px 0 0">${esc(q.a)}</p></div>`).join(''):'<p class="empty">Директордың әдістемелік ісі жөніндегі орынбасары жариялаған жауаптар осында шығады.</p>'};
 
 /* ---------- тәлімгерді бағалау ---------- */
 const CRIT=['Тәлімгерлік жоспарын бірге құрдық, ол түсінікті','Сабағыма тұрақты қатысып, нақты кері байланыс береді','Сабақ жоспарлау мен бағалау бойынша кеңес береді','Құжаттарды толтыруға көмектеседі','Өз сабағына шақырып, тәжірибесімен бөліседі','Қиын жағдайда қолдау көрсетіп, тыңдайды (психологиялық қолдау)','Уақытында байланысқа шығады','Жалпы алғанда тәлімгерлікке ризамын'];
@@ -637,10 +634,12 @@ $('#m_crit').innerHTML=CRIT.map((c,i)=>`<fieldset class="crit" style="border:0;m
 (()=>{const m=['Қыркүйек','Қазан','Қараша','Желтоқсан','Қаңтар','Ақпан','Наурыз','Сәуір','Мамыр'];const cm=new Date().getMonth();const idx={8:0,9:1,10:2,11:3,0:4,1:5,2:6,3:7,4:8}[cm];
  $('#m_month').innerHTML=m.map((x,i)=>`<option ${i===idx?'selected':''}>${x}</option>`).join('')+'<option>Жылдық қорытынды</option>'})();
 $('#m_anon').addEventListener('change',()=>{$('#m_nameWrap').hidden=$('#m_anon').checked});
-$('#mForm').addEventListener('submit',e=>{e.preventDefault();const mentor=$('#m_mentor').value.trim();const sc=CRIT.map((_,i)=>+(document.querySelector(`input[name=cr${i}]:checked`)?.value||0));
+$('#mForm').addEventListener('submit',async e=>{e.preventDefault();const mentor=$('#m_mentor').value.trim();const sc=CRIT.map((_,i)=>+(document.querySelector(`input[name=cr${i}]:checked`)?.value||0));
  if(!mentor){$('#m_err').textContent='Тәлімгердің атын жазыңыз.';return}if(sc.includes(0)){$('#m_err').textContent='Барлық '+CRIT.length+' критерийді бағалаңыз.';return}$('#m_err').textContent='';
- const ev=S.get('evals',[]);ev.push({id:uid(),mentor,month:$('#m_month').value,visits:+$('#m_visits').value||0,sc,comment:$('#m_comment').value.trim(),name:$('#m_anon').checked?'':$('#m_name').value.trim(),at:stamp()});S.set('evals',ev);
- $('#mForm').reset();$('#m_nameWrap').hidden=true;$('#m_visits').value=2;toast('Бағалау жіберілді. Рақмет!');renderAll()});
+ const btn=$('#mForm button[type=submit]');busy(btn,true);
+ try{await api({a:'eval',mentor,month:$('#m_month').value,visits:+$('#m_visits').value||0,sc,comment:$('#m_comment').value.trim(),name:$('#m_anon').checked?'':$('#m_name').value.trim()});
+  $('#mForm').reset();$('#m_nameWrap').hidden=true;$('#m_visits').value=2;toast('Бағалау жіберілді. Рақмет!')}
+ catch(x){$('#m_err').textContent='Жіберу мүмкін болмады: '+x.message+'.'}finally{busy(btn,false)}});
 
 /* ---------- көңіл-күй тексеру ---------- */
 const MQ=['Соңғы аптада ұйқым жақсы болды','Жұмысқа барғым келеді','Қиын жағдайда кімге жүгінетінімді білемін','Сабақтан кейін күшім қалады','Өз жұмысымның нәтижесін көремін'];
@@ -653,92 +652,97 @@ $('#moodQs').addEventListener('change',()=>{const v=MQ.map((_,i)=>document.query
  else{t='Қолдау қажет сияқты';c='var(--bad)';m='Сіз қазір қатты шаршаған болуыңыз мүмкін. Мектеп психологына немесе өзіңіз сенетін адамға айтыңыз, жанындағы формадан да жаза аласыз. Өзіңізге қауіп төнсе, бірден 112 нөміріне хабарласыңыз.'}
  $('#moodRes').innerHTML=`<div class="small mut">Нәтиже: ${s}/15</div><div class="big" style="color:${c};font-size:24px">${t}</div><p style="margin:0">${m}</p>`});
 
-$('#pForm').addEventListener('submit',e=>{e.preventDefault();const t=$('#p_text').value.trim();if(!t){$('#p_err').textContent='Жағдайды қысқаша жазыңыз.';return}$('#p_err').textContent='';
- const qs=S.get('qs',[]);qs.push({id:uid(),type:'psy',topic:$('#p_topic').value,text:t,name:$('#p_contact').value.trim(),at:stamp(),answer:'',pub:false});S.set('qs',qs);$('#pForm').reset();toast('Хатыңыз жіберілді');renderAll()});
+$('#pForm').addEventListener('submit',async e=>{e.preventDefault();const t=$('#p_text').value.trim();if(!t){$('#p_err').textContent='Жағдайды қысқаша жазыңыз.';return}$('#p_err').textContent='';
+ const btn=$('#pForm button[type=submit]');busy(btn,true);
+ try{await api({a:'q',type:'psy',topic:$('#p_topic').value,text:t,name:$('#p_contact').value.trim()});$('#pForm').reset();toast('Хатыңыз жіберілді')}
+ catch(x){$('#p_err').textContent='Жіберу мүмкін болмады: '+x.message+'.'}finally{busy(btn,false)}});
 
 /* ---------- мерзімдер ---------- */
-const DEF_DL=[{id:'d1',t:'Мектепішілік ғылыми жобалар қорғауы (үлгі)',d:'2027-01-14'},{id:'d2',t:'Жас мамандардың аралық есебі мен бейнеролигі (үлгі)',d:'2026-12-25'},{id:'d3',t:'Аттестацияға өтініш қабылдаудың соңғы күні (үлгі)',d:'2027-02-01'},{id:'d4',t:'Тәлімгерлердің жылдық есебі — педагогикалық кеңес (үлгі)',d:'2027-05-28'}];
-const getDl=()=>S.get('dl',null)||DEF_DL;
-const renderDl=()=>{const t=today();const l=getDl().slice().sort((a,b)=>a.d.localeCompare(b.d));const up=l.filter(x=>x.d>=t);
- $('#homeDeadlines').innerHTML=(up.length?up.slice(0,5):[]).map(x=>`<li><span class="d">${fmtD(x.d)}</span><span>${esc(x.t)}</span></li>`).join('')||'<li><span></span><span class="mut">Жақын мерзім жоқ</span></li>';
- $('#dlRows').innerHTML=l.map(x=>`<li class="${x.d<t?'past':''}"><span class="d">${fmtD(x.d)}</span><span style="display:flex;justify-content:space-between;gap:8px;align-items:start">${esc(x.t)} <button class="btn ghost sm" type="button" data-del="${esc(x.id)}" aria-label="Өшіру">✕</button></span></li>`).join('')};
-$('#dlForm').addEventListener('submit',e=>{e.preventDefault();const t=$('#dl_t').value.trim(),d=$('#dl_d').value;if(!t||!d){toast('Атауы мен күнін енгізіңіз');return}const l=getDl();l.push({id:uid(),t,d});S.set('dl',l);$('#dlForm').reset();renderDl()});
-$('#dlRows').addEventListener('click',e=>{const id=e.target.closest('[data-del]')?.dataset.del;if(!id)return;S.set('dl',getDl().filter(x=>x.id!==id));renderDl()});
+const dlItem=(x,del)=>`<li class="${x.d<today()?'past':''}"><span class="d">${fmtD(x.d)}</span><span style="display:flex;justify-content:space-between;gap:8px;align-items:start">${esc(x.t)}${del?` <button class="btn ghost sm" type="button" data-del="${esc(x.id)}" aria-label="Өшіру">✕</button>`:''}</span></li>`;
+const renderDl=()=>{const up=(PUB.dl||[]).filter(x=>x.d>=today()).sort((a,b)=>a.d.localeCompare(b.d));
+ $('#homeDeadlines').innerHTML=up.slice(0,5).map(x=>dlItem(x,false)).join('')||'<li><span></span><span class="mut">Жақын мерзім жоқ</span></li>'};
 
 /* ---------- басты бет: менің өтінімдерім ---------- */
-const renderMine=()=>{const mine=S.get('mine',[]);const apps=S.get('apps',[]).filter(a=>mine.includes(a.id));
- $('#homeMine').innerHTML=apps.length?`<ul class="dl mine">${apps.slice().reverse().map(a=>`<li><span class="d" style="font-size:13px">${esc(a.no)}</span><span><b>${esc(a.topic)}</b><br><span class="small mut">${esc(a.name)} · ${esc(C[a.contest]?.name||'')}</span><br><span class="tag">${esc(a.status)}</span></span></li>`).join('')}</ul>`:'<p class="mut">Сіз әлі өтінім берген жоқсыз. <a href="#jobalar">Өтінім беру →</a></p>'};
+const renderMine=()=>{const apps=S.get('mine2',[]);
+ $('#homeMine').innerHTML=apps.length?`<ul class="dl mine">${apps.slice().reverse().map(a=>`<li><span class="d" style="font-size:13px">${esc(a.no)}<br><span class="mut" style="font-weight:400">код ${esc(a.code)}</span></span><span><b>${esc(a.topic)}</b><br><span class="small mut">${esc(a.name)} · ${esc(C[a.contest]?.name||'')}</span><br><span class="tag">${esc(a.status||'—')}</span></span></li>`).join('')}</ul>`:'<p class="mut">Сіз әлі өтінім берген жоқсыз. <a href="#jobalar">Өтінім беру →</a></p>';
+ $('#mineRefresh').hidden=!apps.length};
+const refreshMine=async quiet=>{const apps=S.get('mine2',[]);if(!apps.length||!API)return;const b=$('#mineRefresh');if(!quiet)busy(b,true,'Тексерілуде…');
+ try{const j=await api({a:'status',items:apps.map(a=>({no:a.no,code:a.code}))});j.items.forEach(it=>{const a=apps.find(x=>x.no===it.no);if(a&&it.status)a.status=it.status});S.set('mine2',apps);renderMine();if(!quiet)toast('Мәртебе жаңартылды')}
+ catch(x){if(!quiet)toast('Тексеру мүмкін болмады: '+x.message)}finally{if(!quiet)busy(b,false)}};
+$('#mineRefresh').addEventListener('click',()=>refreshMine(false));
 
-/* ---------- завуч панелі ---------- */
-const STAT=['Қабылданды','Қаралуда','Пысықтау керек','Мектеп кезеңінде','Ауданға жіберілді','Қалаға жіберілді','Республикаға жіберілді'];
+/* ---------- басқару бөлімі ---------- */
 const MDOCS=['Жоспар','Диагностика','Аралық есеп','Бейнеролик','Қорытынды есеп'];
-const unlocked=()=>{try{return sessionStorage.getItem(P+'z')==='1'}catch(e){return false}};
-const setLock=()=>{$('#lock').hidden=unlocked();$('#panel').hidden=!unlocked()};
-$('#pinForm').addEventListener('submit',e=>{e.preventDefault();if($('#pin').value===S.get('pin','2090')){try{sessionStorage.setItem(P+'z','1')}catch(e){}$('#pin').value='';$('#pinErr').textContent='';setLock();renderZ()}else $('#pinErr').textContent='Код қате.'});
-$('#logout').addEventListener('click',()=>{try{sessionStorage.removeItem(P+'z')}catch(e){}setLock()});
+let ADM=null;
+const tok=()=>{try{return sessionStorage.getItem(P+'tok')||''}catch(e){return ''}};
+const setTok=t=>{try{t?sessionStorage.setItem(P+'tok',t):sessionStorage.removeItem(P+'tok')}catch(e){}};
+const setLock=()=>{$('#lock').hidden=!!tok();$('#panel').hidden=!tok()};
+const adm=async(op,data)=>{try{return await api({a:'admin',token:tok(),op,...(data||{})})}catch(x){if(x.auth){setTok('');ADM=null;setLock();toast('Қайта кіріңіз')}throw x}};
+const loadAdm=async()=>{$('#admState').textContent='Деректер жүктелуде…';try{ADM=await adm('all');$('#admState').textContent='Жаңартылды: '+new Date().toLocaleTimeString('kk-KZ',{hour:'2-digit',minute:'2-digit'});renderZ()}catch(x){$('#admState').textContent='Жүктеу мүмкін болмады: '+x.message}};
+$('#pinForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('#pinForm button');busy(btn,true,'Тексерілуде…');
+ try{const j=await api({a:'login',pw:$('#pin').value});setTok(j.token);$('#pin').value='';$('#pinErr').textContent='';setLock();loadAdm()}catch(x){$('#pinErr').textContent=x.message}finally{busy(btn,false)}});
+$('#logout').addEventListener('click',()=>{setTok('');ADM=null;setLock()});
+$('#reload').addEventListener('click',loadAdm);
+if(window.IZ_SHEET&&/^https:\/\//.test(window.IZ_SHEET)){$('#sheetLink').href=window.IZ_SHEET;$('#sheetLink').hidden=false}
 $$('.ztabs button').forEach(b=>b.addEventListener('click',()=>{$$('.ztabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('.zp').forEach(p=>p.classList.toggle('on',p.id==='z-'+b.dataset.z))}));
-
 const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
-const renderZ=()=>{const apps=S.get('apps',[]),ev=S.get('evals',[]),qs=S.get('qs',[]);
+const renderZ=()=>{if(!ADM)return;const {apps,evals:ev,qs,dl,md,statuses}=ADM;
  const open=qs.filter(q=>!q.answer&&!q.done).length;const all=ev.flatMap(e=>e.sc);
- $('#kpis').innerHTML=[[apps.length,'өтінім барлығы'],[apps.filter(a=>a.contest==='zerde').length+' / '+apps.filter(a=>a.contest==='daryn').length,'«Зерде» / «Дарын»'],[all.length?avg(all).toFixed(1):'—','тәлімгерлердің орташа бағасы'],[open,'жауап күтетін сұрақ']].map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
- const f=$('#fC').value;const list=apps.filter(a=>!f||a.contest===f);
- $('#appRows').innerHTML=list.map(a=>`<tr><td class="small">${esc(a.no)}<br><span class="mut">${esc(a.at)}</span></td><td><b>${esc(a.name)}</b>${a.co?'<br><span class="small mut">+ '+esc(a.co)+'</span>':''}</td><td>${a.grade}</td><td>${esc(C[a.contest]?.name||'')}<br><span class="small mut">${esc(a.sec)}</span></td><td>${esc(a.topic)}<br><span class="small mut">${esc(a.stage)}</span></td><td>${esc(a.lead)}${a.phone?'<br><span class="small mut">'+esc(a.phone)+'</span>':''}</td><td><select class="st" data-st="${esc(a.id)}" aria-label="Мәртебе">${STAT.map(s=>`<option ${s===a.status?'selected':''}>${s}</option>`).join('')}</select></td><td><button class="btn ghost sm" type="button" data-rm="${esc(a.id)}" aria-label="Өтінімді өшіру">✕</button></td></tr>`).join('');
+ $('#kpis').innerHTML=[[apps.length,'өтінім барлығы'],[apps.filter(a=>a.contest==='«Зерде»').length+' / '+apps.filter(a=>a.contest==='«Дарын»').length,'«Зерде» / «Дарын»'],[all.length?avg(all).toFixed(1):'—','тәлімгерлердің орташа бағасы'],[open,'жауап күтетін хат']].map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ const f=$('#fC').value;const list=apps.filter(a=>!f||a.contest===f).slice().reverse();
+ $('#appRows').innerHTML=list.map(a=>`<tr><td class="small">${esc(a.no)}<br><span class="mut">${esc(a.at)}</span></td><td><b>${esc(a.name)}</b>${a.co?'<br><span class="small mut">+ '+esc(a.co)+'</span>':''}</td><td>${esc(a.grade)}</td><td>${esc(a.contest)}<br><span class="small mut">${esc(a.sec)}</span></td><td>${esc(a.topic)}<br><span class="small mut">${esc(a.stage)}</span></td><td>${esc(a.lead)}${a.phone?'<br><span class="small mut">'+esc(a.phone)+'</span>':''}</td><td><select class="st" data-st="${esc(a.no)}" aria-label="Мәртебе">${statuses.map(s=>`<option ${s===a.status?'selected':''}>${esc(s)}</option>`).join('')}</select></td><td><button class="btn ghost sm" type="button" data-rm="${esc(a.no)}" aria-label="Өтінімді өшіру">✕</button></td></tr>`).join('');
  $('#appEmpty').hidden=list.length>0;
- const by={};ev.forEach(e=>{(by[e.mentor]=by[e.mentor]||[]).push(e)});const md=S.get('mdocs',{});
+ const by={};ev.forEach(e=>{(by[e.mentor]=by[e.mentor]||[]).push(e)});
  $('#mentRows').innerHTML=Object.entries(by).sort((a,b)=>avg(a[1].flatMap(e=>e.sc))-avg(b[1].flatMap(e=>e.sc))).map(([m,es])=>{const a=avg(es.flatMap(e=>e.sc));const v=avg(es.map(e=>e.visits));const col=a>=4?'var(--ok)':a>=3?'var(--warn)':'var(--bad)';
   return `<tr><td><b>${esc(m)}</b></td><td class="num">${es.length}</td><td><b style="color:${col}">${a.toFixed(1)}</b><div class="bar"><i style="width:${a/5*100}%;background:${col}"></i></div></td><td class="num" style="color:${v<2?'var(--bad)':'inherit'}">${v.toFixed(1)}${v<2?' ⚠':''}</td><td><div class="mini">${MDOCS.map((d,i)=>`<label><input type="checkbox" data-md="${esc(m)}" data-i="${i}" ${md[m]?.[i]?'checked':''}>${d}</label>`).join('')}</div></td></tr>`}).join('');
  $('#mentEmpty').hidden=ev.length>0;
- const names=[...new Set(ev.map(e=>e.mentor))];$('#mentorNames').innerHTML=names.map(n=>`<option value="${esc(n)}">`).join('');
- const cm=ev.filter(e=>e.comment).slice(-6).reverse();$('#mentComments').innerHTML=cm.length?cm.map(e=>`<div class="qa"><span class="tag">${esc(e.mentor)} · ${esc(e.month)}</span><p class="small" style="margin:6px 0 0">${esc(e.comment)}</p><span class="small mut">${e.name?esc(e.name):'Аты көрсетілмеген'} · ${esc(e.at)}</span></div>`).join(''):'<p class="empty">Пікір жоқ.</p>';
+ $('#mentorNames').innerHTML=Object.keys(by).map(n=>`<option value="${esc(n)}">`).join('');
+ const cm=ev.filter(e=>e.comment).slice(-8).reverse();$('#mentComments').innerHTML=cm.length?cm.map(e=>`<div class="qa"><span class="tag">${esc(e.mentor)} · ${esc(e.month)}</span><p class="small" style="margin:6px 0 0">${esc(e.comment)}</p><span class="small mut">${e.name?esc(e.name):'Аты көрсетілмеген'} · ${esc(e.at)}</span></div>`).join(''):'<p class="empty">Пікір жоқ.</p>';
  $('#qRows').innerHTML=qs.length?qs.slice().reverse().map(q=>`<div class="qa"><span class="tag">${q.type==='psy'?'Психологқа · '+esc(q.topic):'Аттестация'}</span> <span class="small mut">${esc(q.at)}${q.name?' · '+esc(q.name):''}</span><p style="margin:6px 0">${esc(q.text)}</p>`+
-  (q.type==='att'?`<textarea data-ans="${esc(q.id)}" placeholder="Жауап жазыңыз" style="min-height:70px">${esc(q.answer)}</textarea><div style="margin-top:6px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" type="button" data-pub="${esc(q.id)}">${q.pub?'Жаңарту':'Жариялау'}</button>${q.pub?'<span class="tag">Жарияланды</span>':''}</div>`
-  :`<label class="chk"><input type="checkbox" data-done="${esc(q.id)}" ${q.done?'checked':''}><span>Психологқа жеткізілді</span></label>`)+`</div>`).join(''):'<p class="empty">Сұрақ жоқ.</p>'};
-
+  (q.type==='att'?`<textarea data-ans="${esc(q.id)}" placeholder="Жауап жазыңыз" style="min-height:70px">${esc(q.answer)}</textarea><div style="margin-top:6px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn sm" type="button" data-pub="${esc(q.id)}">${q.pub?'Жаңарту':'Жариялау'}</button>${q.pub?'<span class="tag">Жарияланды</span>':''}<button class="btn ghost sm" type="button" data-delq="${esc(q.id)}">Өшіру</button></div>`
+  :`<label class="chk"><input type="checkbox" data-done="${esc(q.id)}" ${q.done?'checked':''}><span>Психологқа жеткізілді</span></label>`)+`</div>`).join(''):'<p class="empty">Хат жоқ.</p>';
+ $('#dlRows').innerHTML=dl.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(x=>dlItem(x,true)).join('')||'<li><span></span><span class="mut">Мерзім қосылмаған</span></li>'};
 $('#fC').addEventListener('change',renderZ);
-$('#appRows').addEventListener('change',e=>{const id=e.target.dataset.st;if(!id)return;const apps=S.get('apps',[]);const a=apps.find(x=>x.id===id);if(a){a.status=e.target.value;S.set('apps',apps);toast('Мәртебе: '+a.status);renderMine()}});
-$('#appRows').addEventListener('click',e=>{const id=e.target.closest('[data-rm]')?.dataset.rm;if(!id)return;const apps=S.get('apps',[]);const a=apps.find(x=>x.id===id);if(!a)return;
- const tr=e.target.closest('tr');if(tr.dataset.confirm!=='1'){tr.dataset.confirm='1';e.target.textContent='Өшіру?';e.target.style.color='var(--bad)';setTimeout(()=>{if(tr.isConnected){tr.dataset.confirm='';e.target.textContent='✕';e.target.style.color=''}},3000);return}
- S.set('apps',apps.filter(x=>x.id!==id));toast('Өтінім өшірілді');renderAll()});
-$('#mentRows').addEventListener('change',e=>{const m=e.target.dataset.md;if(m===undefined)return;const md=S.get('mdocs',{});md[m]=md[m]||{};md[m][e.target.dataset.i]=e.target.checked;S.set('mdocs',md)});
-$('#qRows').addEventListener('click',e=>{const id=e.target.dataset.pub;if(!id)return;const qs=S.get('qs',[]);const q=qs.find(x=>x.id===id);const ans=document.querySelector(`[data-ans="${CSS.escape(id)}"]`).value.trim();if(!ans){toast('Алдымен жауап жазыңыз');return}q.answer=ans;q.pub=true;S.set('qs',qs);toast('Жауап жарияланды');renderAll()});
-$('#qRows').addEventListener('change',e=>{const id=e.target.dataset.done;if(!id)return;const qs=S.get('qs',[]);const q=qs.find(x=>x.id===id);q.done=e.target.checked;S.set('qs',qs);renderZ()});
-
+$('#appRows').addEventListener('change',async e=>{const no=e.target.dataset.st;if(!no)return;try{await adm('setStatus',{no,status:e.target.value});ADM.apps.find(a=>a.no===no).status=e.target.value;toast('Мәртебе: '+e.target.value)}catch(x){toast('Сақталмады: '+x.message);renderZ()}});
+$('#appRows').addEventListener('click',async e=>{const b=e.target.closest('[data-rm]');if(!b)return;const no=b.dataset.rm;
+ if(b.dataset.confirm!=='1'){b.dataset.confirm='1';b.textContent='Өшіру?';b.style.color='var(--bad)';setTimeout(()=>{if(b.isConnected){b.dataset.confirm='';b.textContent='✕';b.style.color=''}},3000);return}
+ try{await adm('delApp',{no});ADM.apps=ADM.apps.filter(a=>a.no!==no);renderZ();toast('Өтінім өшірілді')}catch(x){toast('Өшірілмеді: '+x.message)}});
+$('#mentRows').addEventListener('change',async e=>{const m=e.target.dataset.md;if(m===undefined)return;ADM.md[m]=ADM.md[m]||{};ADM.md[m][e.target.dataset.i]=e.target.checked;try{await adm('mdocs',{mentor:m,docs:ADM.md[m]})}catch(x){toast('Сақталмады: '+x.message)}});
+$('#qRows').addEventListener('click',async e=>{const p=e.target.dataset.pub,d=e.target.dataset.delq;
+ if(p){const ans=document.querySelector(`[data-ans="${CSS.escape(p)}"]`).value.trim();if(!ans){toast('Алдымен жауап жазыңыз');return}busy(e.target,true,'Сақталуда…');try{await adm('answer',{id:p,answer:ans,pub:true});const q=ADM.qs.find(x=>String(x.id)===p);q.answer=ans;q.pub=true;renderZ();loadPub();toast('Жауап жарияланды')}catch(x){toast('Сақталмады: '+x.message);busy(e.target,false)}}
+ if(d){if(e.target.dataset.confirm!=='1'){e.target.dataset.confirm='1';e.target.textContent='Өшіру керек пе?';return}try{await adm('delQ',{id:d});ADM.qs=ADM.qs.filter(x=>String(x.id)!==d);renderZ();loadPub()}catch(x){toast('Өшірілмеді: '+x.message)}}});
+$('#qRows').addEventListener('change',async e=>{const id=e.target.dataset.done;if(!id)return;try{await adm('done',{id,val:e.target.checked});ADM.qs.find(x=>String(x.id)===id).done=e.target.checked;renderZ()}catch(x){toast('Сақталмады: '+x.message)}});
+$('#dlForm').addEventListener('submit',async e=>{e.preventDefault();const t=$('#dl_t').value.trim(),d=$('#dl_d').value;if(!t||!d){toast('Атауы мен күнін енгізіңіз');return}try{await adm('addDl',{t,d});$('#dlForm').reset();await loadAdm();loadPub()}catch(x){toast('Қосылмады: '+x.message)}});
+$('#dlRows').addEventListener('click',async e=>{const id=e.target.closest('[data-del]')?.dataset.del;if(!id)return;try{await adm('delDl',{id});ADM.dl=ADM.dl.filter(x=>x.id!==id);renderZ();loadPub()}catch(x){toast('Өшірілмеді: '+x.message)}});
 const appsTable=()=>{const f=$('#fC').value;const h=['№','Күні','Конкурс','Оқушы','Тең автор','Сынып','Бағыт','Секция','Тақырып','Жетекші','Телефон','Дайындық','Мәртебе','Аннотация'];
- return [h,...S.get('apps',[]).filter(a=>!f||a.contest===f).map(a=>[a.no,a.at,C[a.contest]?.name,a.name,a.co,a.grade,a.dir,a.sec,a.topic,a.lead,a.phone,a.stage,a.status,a.abs])]};
+ return [h,...(ADM?ADM.apps:[]).filter(a=>!f||a.contest===f).map(a=>[a.no,a.at,a.contest,a.name,a.co,a.grade,a.dir,a.sec,a.topic,a.lead,a.phone,a.stage,a.status,a.abs])]};
 $('#csvApps').addEventListener('click',()=>{const rows=appsTable();const csv='﻿'+rows.map(r=>r.map(c=>'"'+String(c??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');
  try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='otinimder-'+today()+'.csv';document.body.appendChild(a);a.click();a.remove();toast('CSV файл дайын')}catch(e){toast('Жүктеу мүмкін болмады — «Кестені көшіру» батырмасын қолданыңыз')}});
 $('#copyApps').addEventListener('click',async()=>{const tsv=appsTable().map(r=>r.map(c=>String(c??'').replace(/[\t\n]/g,' ')).join('\t')).join('\n');try{await navigator.clipboard.writeText(tsv);toast('Көшірілді — Excel немесе Google Sheets-ке қойыңыз')}catch(e){toast('Көшіру мүмкін болмады')}});
 
-$('#seed').addEventListener('click',()=>{const apps=S.get('apps',[]);const y=new Date().getFullYear();const base=apps.length;
- const demo=[['zerde',4,'Нұрланқызы Айым','Химия, биология','Жаратылыстану-математика','Үй жағдайында кристалл өсіру','Ахметова Г.Б.','Жоба дайын'],['zerde',6,'Ерланұлы Әли','Тарих, өлкетану','Қоғамдық-гуманитарлық','Алатау ауданындағы көше атауларының тарихы','Тұрсынов Д.Е.','Зерттеу жүріп жатыр'],['daryn',9,'Қайратқызы Дана','Информатика','Жаратылыстану-математика','Мектеп асханасына арналған кезек болжау қосымшасы','Омарова А.Қ.','Зерттеу жүріп жатыр'],['daryn',10,'Бекзатұлы Тамерлан','Қазақстан тарихы','Қоғамдық-гуманитарлық','Ескі Алматы карталарындағы өзгерістер','Тұрсынов Д.Е.','Идея кезеңі']];
- demo.forEach((d,i)=>apps.push({id:uid(),no:'Ө-'+y+'-'+String(base+i+1).padStart(4,'0'),contest:d[0],grade:d[1],name:d[2],co:'',sec:d[3],dir:d[4],topic:d[5],lead:d[6],phone:'',stage:d[7],abs:'Үлгі аннотация.',status:STAT[i%3],at:stamp()}));S.set('apps',apps);
- const ev=S.get('evals',[]);[['Жұмабекова С.Т.',[5,5,4,5,4,5,5,5],3,'Сабағымды талдап, нақты кеңес береді.'],['Жұмабекова С.Т.',[4,5,4,4,5,4,4,4],2,''],['Исаев Р.М.',[3,2,3,4,2,3,3,3],1,'Кездесуді жиі ауыстырады, уақыт жетпейді.']].forEach(d=>ev.push({id:uid(),mentor:d[0],month:'Қараша',sc:d[1],visits:d[2],comment:d[3],name:'',at:stamp()}));S.set('evals',ev);
- const qs=S.get('qs',[]);qs.push({id:uid(),type:'att',text:'Сарапшы санатына биыл ПББ тапсыру керек пе?',name:'',at:stamp(),answer:'',pub:false});S.set('qs',qs);toast('Үлгі деректер жүктелді');renderAll()});
-$('#wipe').addEventListener('click',()=>{$('#wipeAsk').hidden=false});$('#wipeNo').addEventListener('click',()=>{$('#wipeAsk').hidden=true});
-$('#wipeYes').addEventListener('click',()=>{['apps','mine','evals','qs','mdocs'].forEach(k=>S.set(k,[]));S.set('mdocs',{});$('#wipeAsk').hidden=true;toast('Деректер өшірілді');renderAll()});
-
 /* ---------- маршруттау ---------- */
-const VIEWS=['home','jobalar','attest','jas','zavuch'];
-const route=()=>{const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'home';
- VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));$$('.tabs a,.bnav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)&&a.setAttribute('aria-current','page'));
- if(v==='zavuch'){setLock();if(unlocked())renderZ()}window.scrollTo(0,0)};
+const VIEWS=['home','jobalar','attest','jas','admin'];
+const route=()=>{let h=location.hash.slice(1);if(h==='zavuch')h='admin';const v=VIEWS.includes(h)?h:'home';
+ VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));$$('.tabs a,.bnav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(v==='admin'){setLock();if(tok()&&!ADM)loadAdm()}window.scrollTo(0,0)};
 window.addEventListener('hashchange',route);
 
-const renderAll=()=>{renderMine();renderDl();renderSchoolQA();if(unlocked())renderZ()};
-
 /* ---------- орнату (PWA) ---------- */
-let dp=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('#installBtn').style.display='inline-flex'});
-$('#installBtn').addEventListener('click',async()=>{if(dp){dp.prompt();try{await dp.userChoice}catch(e){}dp=null;$('#installBtn').style.display='none'}});
-const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.matchMedia('(display-mode: standalone)').matches;
-if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone){$('#installCard').hidden=true}
-window.addEventListener('appinstalled',()=>{$('#installState').textContent='Қосымша орнатылды ✓';toast('Қосымша орнатылды')});
+let dp=null;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const standalone=()=>window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if(standalone())$('#installCard').hidden=true;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+window.addEventListener('appinstalled',()=>{$('#installCard').hidden=true;toast('Қосымша орнатылды ✓')});
+$('#installGo').addEventListener('click',async()=>{if(dp){dp.prompt();try{const c=await dp.userChoice;if(c.outcome==='accepted')$('#installCard').hidden=true}catch(e){}dp=null;return}
+ const hint=$('#installHint');hint.hidden=false;
+ hint.innerHTML=ios?'Safari-де төмендегі <b>«Бөлісу»</b> (□↑) батырмасын басыңыз → <b>«На экран Домой»</b> → «Добавить».':'Браузер мәзірін (⋮) ашыңыз → <b>«Қолданбаны орнату»</b> немесе <b>«Басты экранға қосу»</b>.'});
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 
 /* ---------- іске қосу ---------- */
+$('#noServer').hidden=!!API;
 renderContest();fillForm();renderProj();renderEarly();renderDocs();renderFaq();
 const cs=S.get('calc',null);if(cs){$('#c_role').value=cs.role;$('#c_cat').value=cs.cat;$('#c_last').value=cs.last;$('#c_exp').value=cs.exp;$('#c_ret').value=cs.ret}else $('#c_last').value=new Date().getFullYear()-3;
-calc();renderAll();route();
+calc();renderMine();renderDl();renderSchoolQA();route();loadPub();refreshMine(true);
 }
 </script>
 </body>
