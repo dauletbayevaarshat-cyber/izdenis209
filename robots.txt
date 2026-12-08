@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dauletbayevaarshat-cyber.github.io/izdenis209/sitemap.xml
